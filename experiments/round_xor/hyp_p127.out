@@ -1,0 +1,6 @@
+self-test p=127: ok (K1..K4 = 33 109 16 41)
+p=127 hyperplanes=262209280  surviving T=0  (most points needed: 6)
+
+real	1m34.516s
+user	3m7.262s
+sys	0m0.015s

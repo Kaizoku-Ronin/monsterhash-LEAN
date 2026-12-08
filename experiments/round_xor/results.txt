@@ -1,0 +1,80 @@
+MonsterHash v1.0: the whole round through the XOR (4 December 2026).
+Outputs of xorfree.c and degrees.py; example lines trimmed. Full outputs in the .out files.
+
+== p7.out
+self-test p=7: ok (K1..K4 = 1 2 3 0)
+  L1 fails: x0=(0,2,6,0) u=(1,1,2,2) dir(a',c')=(4,1)
+  L1 fails: x0=(0,1,0,2) u=(1,2,3,6) dir(a',c')=(1,4)
+  L1 fails: x0=(0,6,1,3) u=(1,3,2,5) dir(a',c')=(5,0)
+  L1 fails: x0=(0,5,1,3) u=(1,4,3,2) dir(a',c')=(4,1)
+  L3a fails: x0=(0,2,4,3) u=(1,6,5,6) y.d=3
+p=7 lines=137200  L1 failures=4  L3a failures=1  L3b failures=0
+self-test p=7: ok (K1..K4 = 1 2 3 0)
+  L2(H1) span dim 3: w0=(0,1,4) u=(1,4,2)  y0=(3,1,0,4) dy=(0,4,5,2)  rows: (1,0,4,0) (0,1,6,0) (0,0,0,1)
+  L2(H1) span dim 3: w0=(0,4,5) u=(1,4,4)  y0=(2,3,6,5) dy=(1,1,2,4)  rows: (0,1,0,2) (1,0,0,4) (0,0,1,0)
+  L2(H1) span dim 3: w0=(0,2,6) u=(1,4,5)  y0=(2,5,5,6) dy=(0,3,4,5)  rows: (1,0,0,3) (0,0,1,6) (0,1,0,0)
+p=7 H1 lines=2793  span dim 0/1/2/3: 0 0 0 3  (most points needed: 7)
+  L2(H2) span dim 3: w0=(0,6,0) u=(1,0,4)  y0=(5,6,3,0) dy=(0,0,1,0)  rows: (1,0,0,0) (0,1,0,0) (0,0,1,0)
+  L2(H2) span dim 3: w0=(0,6,4) u=(1,0,4)  y0=(1,6,0,0) dy=(0,0,1,0)  rows: (1,0,0,0) (0,1,0,0) (0,0,1,0)
+  L2(H2) span dim 3: w0=(0,4,4) u=(1,1,2)  y0=(6,4,5,0) dy=(4,1,0,0)  rows: (1,0,0,5) (0,1,0,4) (0,0,1,3)
+  L2(H2) span dim 3: w0=(0,5,1) u=(1,1,6)  y0=(4,5,3,0) dy=(5,1,4,0)  rows: (1,0,0,5) (0,1,0,6) (0,0,1,6)
+  L2(H2) span dim 3: w0=(1,0,3) u=(0,1,1)  y0=(5,0,3,0) dy=(4,1,0,0)  rows: (0,1,0,5) (1,0,0,1) (0,0,1,2)
+  L2(H2) span dim 3: w0=(2,0,4) u=(0,1,2)  y0=(1,0,1,0) dy=(3,1,1,0)  rows: (1,0,3,0) (0,1,6,0) (0,0,0,1)
+p=7 H2 lines=2793  span dim 0/1/2/3: 0 0 0 6  (most points needed: 7)
+self-test p=7: ok (K1..K4 = 1 2 3 0)
+p=7 hyperplanes=2800  surviving T=0  (most points needed: 7)
+
+== l1l3_p31.out
+self-test p=31: ok (K1..K4 = 2 0 19 13)
+p=31 lines=917086144  L1 failures=0  L3a failures=0  L3b failures=31
+
+== p31_l2_hyp.out
+self-test p=31: ok (K1..K4 = 2 0 19 13)
+p=31 H1 lines=954273  span dim 0/1/2/3: 0 0 0 0  (most points needed: 9)
+  L2(H2) span dim 3: w0=(0,30,2) u=(1,0,4)  y0=(29,30,17,0) dy=(0,0,16,0)  rows: (1,0,0,0) (0,1,0,0) (0,0,1,0)
+  L2(H2) span dim 3: w0=(0,30,16) u=(1,0,4)  y0=(1,30,0,0) dy=(0,0,16,0)  rows: (1,0,0,0) (0,1,0,0) (0,0,1,0)
+p=31 H2 lines=954273  span dim 0/1/2/3: 0 0 0 2  (most points needed: 31)
+self-test p=31: ok (K1..K4 = 2 0 19 13)
+p=31 hyperplanes=954304  surviving T=0  (most points needed: 497)
+
+== l2_p127.out
+self-test p=127: ok (K1..K4 = 33 109 16 41)
+p=127 H1 lines=262209153  span dim 0/1/2/3: 0 0 0 0  (most points needed: 9)
+  L2(H2) span dim 3: w0=(0,126,41) u=(1,0,93)  y0=(125,126,104,0) dy=(0,0,77,0)  rows: (1,0,0,0) (0,1,0,0) (0,0,1,0)
+  L2(H2) span dim 3: w0=(0,126,64) u=(1,0,93)  y0=(1,126,0,0) dy=(0,0,77,0)  rows: (1,0,0,0) (0,1,0,0) (0,0,1,0)
+p=127 H2 lines=262209153  span dim 0/1/2/3: 0 0 0 2  (most points needed: 127)
+
+== hyp_p127.out
+self-test p=127: ok (K1..K4 = 33 109 16 41)
+p=127 hyperplanes=262209280  surviving T=0  (most points needed: 6)
+
+== degrees.out
+da!=0, b0!=m                     degrees (x.a, x.b, x.c, x.d): [(16, 15, 8, 7)]
+da!=0, b0=m, d0!=-1              degrees (x.a, x.b, x.c, x.d): [(16, 14, 8, 6)]
+da!=0, b0=m, d0=-1               degrees (x.a, x.b, x.c, x.d): [(16, 12, 8, 4)]
+da=0, b0!=-1, I3!=0              degrees (x.a, x.b, x.c, x.d): [(8, 7, 4, 3)]
+da=0, b0!=-1, I3=0               degrees (x.a, x.b, x.c, x.d): [(8, 6, 4, 2), (8, 7, 4, 3)]
+EXCEPTION da=0, b0=-1, I3=0      degrees (x.a, x.b, x.c, x.d): [(8, 4, 4, -1), (8, 7, 4, 3)]
+
+== Special lines (special_lines.c): claim L1 on every line along a special direction ==
+p=31  slopes with zeta^16 in F_p: 16   with eta^8 in F_p: 8
+A: 458066416 special lines, 0 L1 failures
+B: 238328 special lines, 0 L1 failures
+
+real	1m11.518s
+user	2m21.946s
+sys	0m0.004s
+
+p=47  slopes with zeta^16 in F_p: 16   with eta^8 in F_p: 8
+A: 3669520112 special lines, 0 L1 failures
+B: 830584 special lines, 0 L1 failures
+
+real	9m22.505s
+user	18m35.520s
+sys	0m0.075s
+
+== Forward degrees along lines at 2^127 - 1 (lines.py; full output in lines.out) ==
+generic line (zeta^16 not real): every sign pattern (32, 24), independent
+(c, d) fixed, eta^8 not real: every sign pattern (16, 12), independent
+special zeta, random offset: (30, 22) or (30, 23); special eta: (14, 10) or (14, 11); all independent
+deepest horizontal family: (16, 16), with a' - 196882 g of degree 4 or 8; independent

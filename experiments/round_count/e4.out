@@ -1,0 +1,3 @@
+p = 8191: brute force over 67092481 rates found 1 preimage(s) in 13.1s; fold 1's sign is fixed: -1
+algebraic attack: 16 sign patterns, total D = 1120 candidate solutions handled, 1 preimage(s) found in 0.0s
+matches brute force: True

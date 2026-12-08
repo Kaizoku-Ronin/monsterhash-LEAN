@@ -1,0 +1,45 @@
+S4: 2070 candidate symmetries per map (identity included)
+  F1    11 nontrivial: ['perm=(0, 1, 2, 3) eps=(0, 0, 0, 2)', 'perm=(0, 1, 2, 3) eps=(0, 0, 2, 0)', 'perm=(0, 1, 2, 3) eps=(0, 0, 2, 2)']
+  F2    0 nontrivial
+  F3    0 nontrivial
+  F4    0 nontrivial
+  R0    0 nontrivial
+  R1    0 nontrivial
+  R2    0 nontrivial
+  R3    0 nontrivial
+  R4    0 nontrivial
+  R5    0 nontrivial
+  R6    0 nontrivial
+  R7    0 nontrivial
+  R8    0 nontrivial
+  R9    0 nontrivial
+  R10   0 nontrivial
+  R11   0 nontrivial
+  R12   0 nontrivial
+  R13   0 nontrivial
+  R14   0 nontrivial
+  R15   0 nontrivial
+  PERM  0 nontrivial
+S5: input half-pattern against output half-pattern, 4096 states per map
+  F1    chi2 =   12522.0  z = +579.69
+  F2    chi2 =     240.6  z =   +0.74
+  F3    chi2 =     212.4  z =   -0.59
+  F4    chi2 =     209.4  z =   -0.74
+  R0    chi2 =     228.9  z =   +0.18
+  R1    chi2 =     227.0  z =   +0.09
+  R2    chi2 =     195.4  z =   -1.40
+  R3    chi2 =     226.4  z =   +0.06
+  R4    chi2 =     228.1  z =   +0.15
+  R5    chi2 =     173.6  z =   -2.42
+  R6    chi2 =     244.2  z =   +0.90
+  R7    chi2 =     212.5  z =   -0.59
+  R8    chi2 =     247.9  z =   +1.08
+  R9    chi2 =     287.1  z =   +2.93
+  R10   chi2 =     199.8  z =   -1.19
+  R11   chi2 =     236.7  z =   +0.55
+  R12   chi2 =     221.9  z =   -0.15
+  R13   chi2 =     231.5  z =   +0.31
+  R14   chi2 =     194.8  z =   -1.42
+  R15   chi2 =     252.9  z =   +1.31
+  PERM  chi2 =     219.3  z =   -0.27
+done in 9 s

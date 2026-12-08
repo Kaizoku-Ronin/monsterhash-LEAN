@@ -1,0 +1,9 @@
+self-test p=127: ok (K1..K4 = 33 109 16 41)
+p=127 H1 lines=262209153  span dim 0/1/2/3: 0 0 0 0  (most points needed: 9)
+  L2(H2) span dim 3: w0=(0,126,41) u=(1,0,93)  y0=(125,126,104,0) dy=(0,0,77,0)  rows: (1,0,0,0) (0,1,0,0) (0,0,1,0)
+  L2(H2) span dim 3: w0=(0,126,64) u=(1,0,93)  y0=(1,126,0,0) dy=(0,0,77,0)  rows: (1,0,0,0) (0,1,0,0) (0,0,1,0)
+p=127 H2 lines=262209153  span dim 0/1/2/3: 0 0 0 2  (most points needed: 127)
+
+real	3m7.649s
+user	6m12.498s
+sys	0m0.021s
