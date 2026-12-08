@@ -1,0 +1,9 @@
+mode random, N = 32768 calls, 80 signs per call
+constant signs: [] (round, fold)
+largest bias: 0.0073 at (round 0, fold 1); sampling noise 1 sd = 0.0028; next: [0.0071, 0.0058, 0.0056]
+largest |correlation| over 3160 pairs: 0.0205 between [(2, 2), (6, 4)]; noise 1 sd = 0.0055, expected max about 0.0222
+entropy of the first k non-constant signs, in bits (plug-in estimate):
+  k= 4: 4.00 bits, 16 distinct patterns of 16 possible
+  k= 8: 7.99 bits, 256 distinct patterns of 256 possible
+  k=12: 11.91 bits, 4095 distinct patterns of 4096 possible
+  k=16: 14.54 bits, 25744 distinct patterns of 32768 possible

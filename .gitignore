@@ -1,0 +1,6 @@
+.lake/
+__pycache__/
+*.olean
+experiments/round_xor/xorfree
+experiments/invariants/affine_search
+experiments/round_xor/special_lines

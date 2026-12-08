@@ -1,0 +1,38 @@
+Calibration: maps known to carry low-degree structure
+  T1 L0  d=1: 2 invariants
+       g = (0x5ca2b935ca2b935ca2b935ca2b945726)*a + 1*b  (c = 0 )
+       g = 1*c  (c = 0 )
+  T1 L0  d=2: 6 invariants
+       g = (0x5ca2b935ca2b935ca2b935ca2b945726)*a + 1*b  (c = 0 )
+       g = 1*c  (c = 0 )
+       g = (0x5ca2b935ca2b935ca2b935ca2b945726)*a c + 1*a d  (c = 0 )
+       g = (0x7f883da2c4e44cd9144bf85e9a5846ce)*a^2 + (0x3945726b945726b945726b945728ae4d)*a b + 1*b^2  (c = 0 )
+  T2 F1  d=1: 2 nontrivial relations
+  T2 F1  d=2: 6 nontrivial relations
+  T2 F2  d=1: 0 nontrivial relations
+  T2 F2  d=2: 2 nontrivial relations
+  T2 F3  d=1: 0 nontrivial relations
+  T2 F3  d=2: 1 nontrivial relations
+  T2 F4  d=1: 0 nontrivial relations
+  T2 F4  d=2: 0 nontrivial relations
+Rounds and the permutation
+  R0    d=1: T1 0, T2 0;  d=2: T1 0, T2 0;  d=3: T1 0, T2 0;  d=4: T1 0, T2 0
+  R1    d=1: T1 0, T2 0;  d=2: T1 0, T2 0;  d=3: T1 0, T2 0;  d=4: T1 0, T2 0
+  R2    d=1: T1 0, T2 0;  d=2: T1 0, T2 0;  d=3: T1 0, T2 0;  d=4: T1 0, T2 0
+  R3    d=1: T1 0, T2 0;  d=2: T1 0, T2 0;  d=3: T1 0, T2 0;  d=4: T1 0, T2 0
+  R4    d=1: T1 0, T2 0;  d=2: T1 0, T2 0;  d=3: T1 0, T2 0;  d=4: T1 0, T2 0
+  R5    d=1: T1 0, T2 0;  d=2: T1 0, T2 0;  d=3: T1 0, T2 0;  d=4: T1 0, T2 0
+  R6    d=1: T1 0, T2 0;  d=2: T1 0, T2 0;  d=3: T1 0, T2 0;  d=4: T1 0, T2 0
+  R7    d=1: T1 0, T2 0;  d=2: T1 0, T2 0;  d=3: T1 0, T2 0;  d=4: T1 0, T2 0
+  R8    d=1: T1 0, T2 0;  d=2: T1 0, T2 0;  d=3: T1 0, T2 0;  d=4: T1 0, T2 0
+  R9    d=1: T1 0, T2 0;  d=2: T1 0, T2 0;  d=3: T1 0, T2 0;  d=4: T1 0, T2 0
+  R10   d=1: T1 0, T2 0;  d=2: T1 0, T2 0;  d=3: T1 0, T2 0;  d=4: T1 0, T2 0
+  R11   d=1: T1 0, T2 0;  d=2: T1 0, T2 0;  d=3: T1 0, T2 0;  d=4: T1 0, T2 0
+  R12   d=1: T1 0, T2 0;  d=2: T1 0, T2 0;  d=3: T1 0, T2 0;  d=4: T1 0, T2 0
+  R13   d=1: T1 0, T2 0;  d=2: T1 0, T2 0;  d=3: T1 0, T2 0;  d=4: T1 0, T2 0
+  R14   d=1: T1 0, T2 0;  d=2: T1 0, T2 0;  d=3: T1 0, T2 0;  d=4: T1 0, T2 0
+  R15   d=1: T1 0, T2 0;  d=2: T1 0, T2 0;  d=3: T1 0, T2 0;  d=4: T1 0, T2 0
+  PERM  d=1: T1 0, T2 0;  d=2: T1 0, T2 0;  d=3: T1 0, T2 0;  d=4: T1 0, T2 0
+  R0    d=6: T1 0, T2 0  (T2: 420 unknowns)
+  PERM  d=6: T1 0, T2 0  (T2: 420 unknowns)
+done in 2 s

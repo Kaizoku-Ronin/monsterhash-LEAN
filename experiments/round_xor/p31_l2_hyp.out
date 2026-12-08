@@ -1,0 +1,7 @@
+self-test p=31: ok (K1..K4 = 2 0 19 13)
+p=31 H1 lines=954273  span dim 0/1/2/3: 0 0 0 0  (most points needed: 9)
+  L2(H2) span dim 3: w0=(0,30,2) u=(1,0,4)  y0=(29,30,17,0) dy=(0,0,16,0)  rows: (1,0,0,0) (0,1,0,0) (0,0,1,0)
+  L2(H2) span dim 3: w0=(0,30,16) u=(1,0,4)  y0=(1,30,0,0) dy=(0,0,16,0)  rows: (1,0,0,0) (0,1,0,0) (0,0,1,0)
+p=31 H2 lines=954273  span dim 0/1/2/3: 0 0 0 2  (most points needed: 31)
+self-test p=31: ok (K1..K4 = 2 0 19 13)
+p=31 hyperplanes=954304  surviving T=0  (most points needed: 497)

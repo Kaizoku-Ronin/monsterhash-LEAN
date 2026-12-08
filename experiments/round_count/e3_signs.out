@@ -1,0 +1,9 @@
+mode cico, N = 131072 calls, 80 signs per call
+constant signs: [(0, 0)] (round, fold)
+largest bias: 0.0039 at (round 0, fold 1); sampling noise 1 sd = 0.0014; next: [0.0035, 0.0032, 0.003]
+largest |correlation| over 3081 pairs: 0.0112 between [(8, 4), (10, 3)]; noise 1 sd = 0.0028, expected max about 0.0111
+entropy of the first k non-constant signs, in bits (plug-in estimate):
+  k= 4: 4.00 bits, 16 distinct patterns of 16 possible
+  k= 8: 8.00 bits, 256 distinct patterns of 256 possible
+  k=12: 11.98 bits, 4096 distinct patterns of 4096 possible
+  k=16: 15.59 bits, 56693 distinct patterns of 65536 possible

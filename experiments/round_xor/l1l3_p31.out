@@ -1,0 +1,37 @@
+self-test p=31: ok (K1..K4 = 2 0 19 13)
+  L3b fails: x0=(0,15,15,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,16,14,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,16,16,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,17,13,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,17,17,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,18,12,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,18,18,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,19,11,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,19,19,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,20,10,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,20,20,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,21,9,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,21,21,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,22,8,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,22,22,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,23,7,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,23,23,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,24,6,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,24,24,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,25,5,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,25,25,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,26,4,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,26,26,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,27,3,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,27,27,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,28,2,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,28,28,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,29,1,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,29,29,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,30,0,0) u=(1,0,0,0) y.b-K2y.d=30
+  L3b fails: x0=(0,30,30,0) u=(1,0,0,0) y.b-K2y.d=30
+p=31 lines=917086144  L1 failures=0  L3a failures=0  L3b failures=31
+
+real	2m16.219s
+user	4m28.184s
+sys	0m0.018s

@@ -1,0 +1,6 @@
+name = "monsterhash"
+version = "0.1.0"
+defaultTargets = ["MonsterHash"]
+
+[[lean_lib]]
+name = "MonsterHash"

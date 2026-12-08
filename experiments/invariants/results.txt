@@ -1,0 +1,193 @@
+MonsterHash v1.0: invariant subspaces and symmetries (4 December 2026). Example lines omitted; see the .out files.
+
+== s1_p7.out
+ F1 k=1: 137200 cosets affine 2744 invariant 0 fixed 0
+ F1 k=2: 139650 cosets affine 833 invariant 7 fixed 0
+ F1 k=3: 2800 cosets affine 56 invariant 0 fixed 0
+ F2 k=1: 137200 cosets affine 0 invariant 0 fixed 0
+ F2 k=2: 139650 cosets affine 1 invariant 1 fixed 0
+ F2 k=3: 2800 cosets affine 0 invariant 0 fixed 0
+ F3 k=1: 137200 cosets affine 0 invariant 0 fixed 0
+ F3 k=2: 139650 cosets affine 0 invariant 0 fixed 0
+ F3 k=3: 2800 cosets affine 0 invariant 0 fixed 0
+ F4 k=1: 137200 cosets affine 0 invariant 0 fixed 0
+ F4 k=2: 139650 cosets affine 0 invariant 0 fixed 0
+ F4 k=3: 2800 cosets affine 0 invariant 0 fixed 0
+ R0 k=1: 137200 cosets affine 0 invariant 0 fixed 0
+ R0 k=2: 139650 cosets affine 0 invariant 0 fixed 0
+ R0 k=3: 2800 cosets affine 0 invariant 0 fixed 0
+ R1 k=1: 137200 cosets affine 0 invariant 0 fixed 0
+ R1 k=2: 139650 cosets affine 0 invariant 0 fixed 0
+ R1 k=3: 2800 cosets affine 0 invariant 0 fixed 0
+ R2 k=1: 137200 cosets affine 0 invariant 0 fixed 0
+ R2 k=2: 139650 cosets affine 0 invariant 0 fixed 0
+ R2 k=3: 2800 cosets affine 0 invariant 0 fixed 0
+ R3 k=1: 137200 cosets affine 0 invariant 0 fixed 0
+ R3 k=2: 139650 cosets affine 0 invariant 0 fixed 0
+ R3 k=3: 2800 cosets affine 0 invariant 0 fixed 0
+ R4 k=1: 137200 cosets affine 0 invariant 0 fixed 0
+ R4 k=2: 139650 cosets affine 0 invariant 0 fixed 0
+ R4 k=3: 2800 cosets affine 0 invariant 0 fixed 0
+ R5 k=1: 137200 cosets affine 0 invariant 0 fixed 0
+ R5 k=2: 139650 cosets affine 0 invariant 0 fixed 0
+ R5 k=3: 2800 cosets affine 0 invariant 0 fixed 0
+ R6 k=1: 137200 cosets affine 0 invariant 0 fixed 0
+ R6 k=2: 139650 cosets affine 0 invariant 0 fixed 0
+ R6 k=3: 2800 cosets affine 0 invariant 0 fixed 0
+ R7 k=1: 137200 cosets affine 0 invariant 0 fixed 0
+ R7 k=2: 139650 cosets affine 0 invariant 0 fixed 0
+ R7 k=3: 2800 cosets affine 0 invariant 0 fixed 0
+ R8 k=1: 137200 cosets affine 0 invariant 0 fixed 0
+ R8 k=2: 139650 cosets affine 0 invariant 0 fixed 0
+ R8 k=3: 2800 cosets affine 0 invariant 0 fixed 0
+ R9 k=1: 137200 cosets affine 0 invariant 0 fixed 0
+ R9 k=2: 139650 cosets affine 0 invariant 0 fixed 0
+ R9 k=3: 2800 cosets affine 0 invariant 0 fixed 0
+ R10 k=1: 137200 cosets affine 0 invariant 0 fixed 0
+ R10 k=2: 139650 cosets affine 0 invariant 0 fixed 0
+ R10 k=3: 2800 cosets affine 0 invariant 0 fixed 0
+ R11 k=1: 137200 cosets affine 0 invariant 0 fixed 0
+ R11 k=2: 139650 cosets affine 0 invariant 0 fixed 0
+ R11 k=3: 2800 cosets affine 0 invariant 0 fixed 0
+ R12 k=1: 137200 cosets affine 0 invariant 0 fixed 0
+ R12 k=2: 139650 cosets affine 0 invariant 0 fixed 0
+ R12 k=3: 2800 cosets affine 0 invariant 0 fixed 0
+ R13 k=1: 137200 cosets affine 0 invariant 0 fixed 0
+ R13 k=2: 139650 cosets affine 0 invariant 0 fixed 0
+ R13 k=3: 2800 cosets affine 0 invariant 0 fixed 0
+ R14 k=1: 137200 cosets affine 0 invariant 0 fixed 0
+ R14 k=2: 139650 cosets affine 0 invariant 0 fixed 0
+ R14 k=3: 2800 cosets affine 0 invariant 0 fixed 0
+ R15 k=1: 137200 cosets affine 0 invariant 0 fixed 0
+ R15 k=2: 139650 cosets affine 0 invariant 0 fixed 0
+ R15 k=3: 2800 cosets affine 0 invariant 0 fixed 0
+ PERM k=1: 137200 cosets affine 0 invariant 0 fixed 0
+ PERM k=2: 139650 cosets affine 0 invariant 0 fixed 0
+ PERM k=3: 2800 cosets affine 0 invariant 0 fixed 0
+
+real	0m0.429s
+user	0m0.835s
+sys	0m0.017s
+
+== s1_p31.out
+# run 1: one and two Feistel steps, rounds 1, 3, 4
+ F1 k=1: 917086144 cosets affine 953312 invariant 0 fixed 0
+ F1 k=2: 918010626 cosets affine 62465 invariant 31 fixed 0
+ F1 k=3: 954304 cosets affine 992 invariant 0 fixed 0
+ F2 k=1: 917086144 cosets affine 0 invariant 0 fixed 0
+ F2 k=2: 918010626 cosets affine 1 invariant 1 fixed 0
+ F2 k=3: 954304 cosets affine 0 invariant 0 fixed 0
+ R1 k=1: 917086144 cosets affine 0 invariant 0 fixed 0
+ R1 k=2: 918010626 cosets affine 0 invariant 0 fixed 0
+ R1 k=3: 954304 cosets affine 0 invariant 0 fixed 0
+ R3 k=1: 917086144 cosets affine 0 invariant 0 fixed 0
+ R3 k=2: 918010626 cosets affine 0 invariant 0 fixed 0
+ R3 k=3: 954304 cosets affine 0 invariant 0 fixed 0
+ R4 k=1: 917086144 cosets affine 0 invariant 0 fixed 0
+ R4 k=2: 918010626 cosets affine 0 invariant 0 fixed 0
+ R4 k=3: 954304 cosets affine 0 invariant 0 fixed 0
+# run 2: three and four Feistel steps, round 0, the permutation
+ F3 k=1: 917086144 cosets affine 0 invariant 0 fixed 0
+ F3 k=2: 918010626 cosets affine 0 invariant 0 fixed 0
+ F3 k=3: 954304 cosets affine 0 invariant 0 fixed 0
+ F4 k=1: 917086144 cosets affine 0 invariant 0 fixed 0
+ F4 k=2: 918010626 cosets affine 0 invariant 0 fixed 0
+ F4 k=3: 954304 cosets affine 0 invariant 0 fixed 0
+ R0 k=1: 917086144 cosets affine 0 invariant 0 fixed 0
+ R0 k=2: 918010626 cosets affine 0 invariant 0 fixed 0
+ R0 k=3: 954304 cosets affine 0 invariant 0 fixed 0
+ PERM k=1: 917086144 cosets affine 0 invariant 0 fixed 0
+ PERM k=2: 918010626 cosets affine 0 invariant 0 fixed 0
+ PERM k=3: 954304 cosets affine 0 invariant 0 fixed 0
+
+== s3_poly.out
+Calibration: maps known to carry low-degree structure
+ T1 L0 d=1: 2 invariants
+ g = (0x5ca2b935ca2b935ca2b935ca2b945726)*a + 1*b (c = 0 )
+ g = 1*c (c = 0 )
+ T1 L0 d=2: 6 invariants
+ g = (0x5ca2b935ca2b935ca2b935ca2b945726)*a + 1*b (c = 0 )
+ g = 1*c (c = 0 )
+ g = (0x5ca2b935ca2b935ca2b935ca2b945726)*a c + 1*a d (c = 0 )
+ g = (0x7f883da2c4e44cd9144bf85e9a5846ce)*a^2 + (0x3945726b945726b945726b945728ae4d)*a b + 1*b^2 (c = 0 )
+ T2 F1 d=1: 2 nontrivial relations
+ T2 F1 d=2: 6 nontrivial relations
+ T2 F2 d=1: 0 nontrivial relations
+ T2 F2 d=2: 2 nontrivial relations
+ T2 F3 d=1: 0 nontrivial relations
+ T2 F3 d=2: 1 nontrivial relations
+ T2 F4 d=1: 0 nontrivial relations
+ T2 F4 d=2: 0 nontrivial relations
+Rounds and the permutation
+ R0 d=1: T1 0, T2 0; d=2: T1 0, T2 0; d=3: T1 0, T2 0; d=4: T1 0, T2 0
+ R1 d=1: T1 0, T2 0; d=2: T1 0, T2 0; d=3: T1 0, T2 0; d=4: T1 0, T2 0
+ R2 d=1: T1 0, T2 0; d=2: T1 0, T2 0; d=3: T1 0, T2 0; d=4: T1 0, T2 0
+ R3 d=1: T1 0, T2 0; d=2: T1 0, T2 0; d=3: T1 0, T2 0; d=4: T1 0, T2 0
+ R4 d=1: T1 0, T2 0; d=2: T1 0, T2 0; d=3: T1 0, T2 0; d=4: T1 0, T2 0
+ R5 d=1: T1 0, T2 0; d=2: T1 0, T2 0; d=3: T1 0, T2 0; d=4: T1 0, T2 0
+ R6 d=1: T1 0, T2 0; d=2: T1 0, T2 0; d=3: T1 0, T2 0; d=4: T1 0, T2 0
+ R7 d=1: T1 0, T2 0; d=2: T1 0, T2 0; d=3: T1 0, T2 0; d=4: T1 0, T2 0
+ R8 d=1: T1 0, T2 0; d=2: T1 0, T2 0; d=3: T1 0, T2 0; d=4: T1 0, T2 0
+ R9 d=1: T1 0, T2 0; d=2: T1 0, T2 0; d=3: T1 0, T2 0; d=4: T1 0, T2 0
+ R10 d=1: T1 0, T2 0; d=2: T1 0, T2 0; d=3: T1 0, T2 0; d=4: T1 0, T2 0
+ R11 d=1: T1 0, T2 0; d=2: T1 0, T2 0; d=3: T1 0, T2 0; d=4: T1 0, T2 0
+ R12 d=1: T1 0, T2 0; d=2: T1 0, T2 0; d=3: T1 0, T2 0; d=4: T1 0, T2 0
+ R13 d=1: T1 0, T2 0; d=2: T1 0, T2 0; d=3: T1 0, T2 0; d=4: T1 0, T2 0
+ R14 d=1: T1 0, T2 0; d=2: T1 0, T2 0; d=3: T1 0, T2 0; d=4: T1 0, T2 0
+ R15 d=1: T1 0, T2 0; d=2: T1 0, T2 0; d=3: T1 0, T2 0; d=4: T1 0, T2 0
+ PERM d=1: T1 0, T2 0; d=2: T1 0, T2 0; d=3: T1 0, T2 0; d=4: T1 0, T2 0
+ R0 d=6: T1 0, T2 0 (T2: 420 unknowns)
+ PERM d=6: T1 0, T2 0 (T2: 420 unknowns)
+done in 2 s
+
+== s4_s5.out
+S4: 2070 candidate symmetries per map (identity included)
+ F1 11 nontrivial: ['perm=(0, 1, 2, 3) eps=(0, 0, 0, 2)', 'perm=(0, 1, 2, 3) eps=(0, 0, 2, 0)', 'perm=(0, 1, 2, 3) eps=(0, 0, 2, 2)']
+ F2 0 nontrivial
+ F3 0 nontrivial
+ F4 0 nontrivial
+ R0 0 nontrivial
+ R1 0 nontrivial
+ R2 0 nontrivial
+ R3 0 nontrivial
+ R4 0 nontrivial
+ R5 0 nontrivial
+ R6 0 nontrivial
+ R7 0 nontrivial
+ R8 0 nontrivial
+ R9 0 nontrivial
+ R10 0 nontrivial
+ R11 0 nontrivial
+ R12 0 nontrivial
+ R13 0 nontrivial
+ R14 0 nontrivial
+ R15 0 nontrivial
+ PERM 0 nontrivial
+S5: input half-pattern against output half-pattern, 4096 states per map
+ F1 chi2 = 12522.0 z = +579.69
+ F2 chi2 = 240.6 z = +0.74
+ F3 chi2 = 212.4 z = -0.59
+ F4 chi2 = 209.4 z = -0.74
+ R0 chi2 = 228.9 z = +0.18
+ R1 chi2 = 227.0 z = +0.09
+ R2 chi2 = 195.4 z = -1.40
+ R3 chi2 = 226.4 z = +0.06
+ R4 chi2 = 228.1 z = +0.15
+ R5 chi2 = 173.6 z = -2.42
+ R6 chi2 = 244.2 z = +0.90
+ R7 chi2 = 212.5 z = -0.59
+ R8 chi2 = 247.9 z = +1.08
+ R9 chi2 = 287.1 z = +2.93
+ R10 chi2 = 199.8 z = -1.19
+ R11 chi2 = 236.7 z = +0.55
+ R12 chi2 = 221.9 z = -0.15
+ R13 chi2 = 231.5 z = +0.31
+ R14 chi2 = 194.8 z = -1.42
+ R15 chi2 = 252.9 z = +1.31
+ PERM chi2 = 219.3 z = -0.27
+done in 9 s
+
+== s5_recheck.out
+S5: input half-pattern against output half-pattern, 32768 states per map
+ R5 chi2 = 229.9 z = +0.23
+ R9 chi2 = 223.2 z = -0.08

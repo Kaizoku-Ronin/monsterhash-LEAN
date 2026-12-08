@@ -1,0 +1,40 @@
+p = 2^127 - 1; (deg a', deg g, rank): number of sign patterns, over 4 lines each
+
+generic line (zeta^16 not real): {(32, 24, 2): 128}
+(c, d) fixed, eta^8 not real:    {(16, 12, 2): 128}
+
+special slopes zeta, zeta / conj(zeta) = w with w^16 = 1, random offsets:
+  order of w =  1: {(30, 22, 2): 128}
+  order of w = 16: {(30, 23, 2): 128}
+  order of w =  8: {(30, 22, 2): 128}
+  order of w = 16: {(30, 23, 2): 128}
+  order of w =  4: {(30, 22, 2): 128}
+  order of w = 16: {(30, 23, 2): 128}
+  order of w =  8: {(30, 22, 2): 128}
+  order of w = 16: {(30, 23, 2): 128}
+  order of w =  2: {(30, 22, 2): 128}
+  order of w = 16: {(30, 23, 2): 128}
+  order of w =  8: {(30, 22, 2): 128}
+  order of w = 16: {(30, 23, 2): 128}
+  order of w =  4: {(30, 22, 2): 128}
+  order of w = 16: {(30, 23, 2): 128}
+  order of w =  8: {(30, 22, 2): 128}
+  order of w = 16: {(30, 23, 2): 128}
+
+special slopes eta with (c, d) fixed, w^8 = 1:
+  order of w =  1: {(14, 10, 2): 128}
+  order of w =  8: {(14, 11, 2): 128}
+  order of w =  4: {(14, 10, 2): 128}
+  order of w =  8: {(14, 11, 2): 128}
+  order of w =  2: {(14, 10, 2): 128}
+  order of w =  8: {(14, 11, 2): 128}
+  order of w =  4: {(14, 10, 2): 128}
+  order of w =  8: {(14, 11, 2): 128}
+
+the deepest horizontal family: d-direction 0, d = 0, b = m - s1 (c - m) along the line
+  s1 =  1 (patterns with that first sign): {(16, 16, "a' - 196882 g has degree 4", 2): 16, (16, 16, "a' - 196882 g has degree 8", 2): 48}
+  s1 = -1 (patterns with that first sign): {(16, 16, "a' - 196882 g has degree 4", 2): 16, (16, 16, "a' - 196882 g has degree 8", 2): 48}
+
+(c, d) fixed, eta real, R1 - (m, m) real at t = 0 (R1's line through (-1, m)):
+  random d:           {(12, 8, 2): 64, (14, 10, 2): 64}
+  d = 0 (Y constant): {(8, 8, 2): 64, (14, 10, 2): 64}

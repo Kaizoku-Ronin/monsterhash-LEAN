@@ -1,0 +1,7 @@
+round 1: rate words a, b: deg f = 16, deg g = 8, Bezout 128, D = 64 (0.500 of Bezout), 64 distinct (0.0s)
+round 2, after Feistel step 1: its two new words: deg f = 32, deg g = 32, Bezout 1024, D = 256 (0.250 of Bezout), 256 distinct (0.1s)
+round 2, after Feistel step 2: its two new words: deg f = 64, deg g = 64, Bezout 4096, D = 1024 (0.250 of Bezout), 1024 distinct (0.9s)
+round 2, after Feistel step 3: its two new words: deg f = 128, deg g = 128, Bezout 16384, D = 4096 (0.250 of Bezout), 4096 distinct (15.6s)
+round 2, after Feistel step 4: its two new words: deg f = 256, deg g = 256, Bezout 65536, D = 16384 (0.250 of Bezout), 16384 distinct (389.6s)
+
+[exited with code 0]

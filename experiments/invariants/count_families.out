@@ -1,0 +1,5 @@
+$ python3 count_families.py 7 11 13
+p=7: OneStep planes = 833, 2p^3+3p^2 = 833, match = True
+p=11: OneStep planes = 3025, 2p^3+3p^2 = 3025, match = True
+p=13: OneStep planes = 4901, 2p^3+3p^2 = 4901, match = True
+(9 min on one core)

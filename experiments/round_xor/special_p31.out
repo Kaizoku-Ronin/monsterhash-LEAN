@@ -1,0 +1,7 @@
+p=31  slopes with zeta^16 in F_p: 16   with eta^8 in F_p: 8
+A: 458066416 special lines, 0 L1 failures
+B: 238328 special lines, 0 L1 failures
+
+real	1m11.518s
+user	2m21.946s
+sys	0m0.004s
